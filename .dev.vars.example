@@ -1,0 +1,4 @@
+# Telegram Bot Token — get it from @BotFather (send /newbot)
+TG_BOT_TOKEN=
+# Telegram Chat ID — send /start to @userinfobot to get it
+TG_CHAT_ID=
